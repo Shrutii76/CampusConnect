@@ -1,0 +1,44 @@
+<resources>
+    <string name="invalid_username">Not a valid username</string>
+    <string name="invalid_password">Password must be >5 characters</string>
+    <string name="login_failed">"Login failed"</string>
+
+    <string name="app_name">CampusConnect</string>
+    <string name="campus_connect_logo">CampusConnect Logo</string>
+    <string name="create_account_title">Create Account</string>
+    <string name="join_campus_community">Join your campus community.</string>
+    <string name="full_name_label">Full Name</string>
+    <string name="full_name_hint">John Doe</string>
+    <string name="email_label">Email Address</string>
+    <string name="email_hint">you@example.com</string>
+    <string name="password_label">Password</string>
+    <string name="password_hint_stars">••••••••</string>
+    <string name="confirm_password_label">Confirm Password</string>
+    <string name="sign_up_button">Sign Up</string>
+    <string name="login_link_text">Already have an account? Log In</string>
+    <string name="title_activity_login">Login</string>
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="action_sign_in">Log in</string>
+    <string name="check_the_notice_board_for_detailed_timings_and_locations">Check the notice board for detailed timings and locations.</string>
+    <string name="campusconnect_logo">CampusConnect Logo</string>
+    <string name="search">Search</string>
+    <string name="notifications">Notifications</string>
+    <string name="mid_term_exams_schedule_released">Mid-Term Exams Schedule Released</string>
+    <string name="latest_feed">Latest Feed</string>
+    <string name="tech_fest_icon">Tech Fest Icon</string>
+    <string name="annual_tech_fest_quot_innovate_2024_quot">Annual Tech Fest \"Innovate 2024\"</string>
+    <string name="the_annual_tech_fest_is_back_get_ready_for_a_week_of_coding_workshops_and_fun">The annual tech fest is back! Get ready for a week of coding, workshops, and fun.</string>
+    <string name="_2_hours_ago">2 hours ago</string>
+    <string name="new_club_icon">New Club Icon</string>
+    <string name="new_club_the_debate_society">New Club: The Debate Society</string>
+    <string name="join_the_inaugural_meeting_next_tuesday_to_sharpen_your_rhetoric_skills">Join the inaugural meeting next Tuesday to sharpen your rhetoric skills.</string>
+    <string name="_1_day_ago">1 day ago</string>
+    <string name="library_icon">Library Icon</string>
+    <string name="library_hours_extended">Library Hours Extended</string>
+    <string name="the_main_library_will_now_be_open_until_10_pm_for_the_duration_of_the_exam_period">The main library will now be open until 10 PM for the duration of the exam period.</string>
+    <string name="_5_hours_ago">5 hours ago</string>
+    <string name="campus_updates">Campus Updates</string>
+    <string name="welcome">Welcome ! </string>
+</resources>
